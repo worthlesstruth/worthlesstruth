@@ -2,8 +2,8 @@
 
 <table>
   <tr>
-    <td width="340">
-      <img width="340" height="340" alt="imagen" src="https://github.com/user-attachments/assets/199a7ddd-feda-4636-8785-73629035d911"/>
+    <td width="240">
+      <img width="240" height="240" alt="imagen" src="https://github.com/user-attachments/assets/199a7ddd-feda-4636-8785-73629035d911"/>
     </td>
     <td valign="middle">
       ૮ ꒰ིྀ ♡‸◟꒱ིྀ ა─ You can call me Blossom!
