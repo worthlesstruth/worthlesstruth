@@ -17,13 +17,13 @@ Any pony can do C+H unless a DNI-DNIUF is specified.໒꒱𓈒ׅৎ
 
 <table width="100%">
   <tr>
-    <td valign="right" width="66%">
+    <td valign="right" width="55%">
        𓈒૮꒰ྀི ᴗ͈ . ᴗ͈ ∩꒱აྀི ⸝⸝◟ ͜ My personality can be quite varied; at times, I might act rather impulsively—or even quite childishly—and then suddenly go silent and stop talking. I’m not angry with you, though! So, if that bothers you, just let me know so I can become aware of it.◟𓈒ֺּׅ །ྀི
                   
       
    ꒰۪۪꒰۪۪ ᩧ❤۫ 𓈒ֺּI’m a fictionlink of all the Pure Vanilla variants—especially Pure Vanilla Kitsune—so you might see me in PT wearing his skin, or the Seraphim PV skin!𓈒໒ 𓏼ཾ›̥̥̥𓈒ཫ
 
-<td width="240" align="right">
+<td width="340" align="right">
 <img width="240" height="240" alt="image" src="https://github.com/user-attachments/assets/8cf0bad9-8a16-40c6-b5cd-2eddbbc837af" />
 
 
