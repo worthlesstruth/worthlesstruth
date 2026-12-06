@@ -3,7 +3,7 @@
 <img width="1280" height="171" alt="image" src="https://github.com/user-attachments/assets/e3338ed0-3448-422d-83ec-9e0f250d0b92" />
 
 
-<img width="1280" height="763" alt="image" src="https://github.com/user-attachments/assets/67d2f9d7-7da7-44b2-af52-6c7cdd846974" />
+<img width="1200" height="661" alt="image" src="https://github.com/user-attachments/assets/5139be10-0eff-4015-8eed-432a41100e06" />
 
 
 
