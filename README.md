@@ -29,6 +29,13 @@ Any pony can do C+H unless a DNI-DNIUF is specified.໒꒱𓈒ׅৎ
 
   </tr>
 </table>
+
+
+<img width="1280" height="86" alt="image" src="https://github.com/user-attachments/assets/bd65167b-9043-4701-be96-eabaced07d7b" />
+
+
+
+
 <img width="900" height="444" alt="image" src="https://github.com/user-attachments/assets/6c6c8350-2c52-47c9-abe0-3ede70be5c81" />
 
 
