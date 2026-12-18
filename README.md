@@ -5,8 +5,9 @@
     spread awareness!
 
 if you sit in crk area in ponytown pls read about LumineSyrupCookie"/ "SHADOWMILKCOOKIE"/"ShadowNightLive"  Be careful with this person!
+If anyone supports the actions of Mabel—luminesyrup—, they are strictly prohibited from interacting with me!! ᩧ❤۫ 
 
-https://linktr.ee/healthychaos
+Link where the evidence is attached https://linktr.ee/healthychaos
     <td width="240">
       <img width="240" height="240" alt="imagen" src="https://github.com/user-attachments/assets/199a7ddd-feda-4636-8785-73629035d911"/>
     </td>
