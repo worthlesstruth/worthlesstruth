@@ -2,10 +2,11 @@
 
 <table>
   <tr>
-    spread awareness!
+<h1 align="center">SPREAD AWARENESS!</h1>
 
-if you sit in crk area in ponytown pls read about LumineSyrupCookie"/ "SHADOWMILKCOOKIE"/"ShadowNightLive"  Be careful with this person!
-If anyone supports the actions of Mabel—luminesyrup—, they are strictly prohibited from interacting with me!! ᩧ❤۫ 
+if you sit in crk area in ponytown pls read about LumineSyrupCookie"/ "SHADOWMILKCOOKIE"/"ShadowNightLive and more githubs"  Be careful with this person!                  
+      
+   If anyone supports the actions of Mabel—luminesyrup—, they are strictly prohibited from interacting with me!! ᩧ❤۫ 
 
 Link where the evidence is attached https://linktr.ee/healthychaos
 
