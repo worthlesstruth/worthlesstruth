@@ -19,15 +19,15 @@ Link where the evidence is attached https://linktr.ee/healthychaos
 Any pony can do C+H unless a DNI-DNIUF is specified.໒꒱𓈒ׅৎ
            
       
-   ໒𐔌ೀ I love interacting with everyone, but my social battery tends to run out pretty quickly—so I might just end up sitting behind your pony, reading what you write and nodding along (it’s not meant to be rude! It’s just my way of letting you know that I’m reading your messages).꒰𓏼´ `𓏼 ྀིᥩ
+   ໒𐔌ೀ I absolutely love hugs, so feel free to come up and hug me—they’re always welcome! That said, I’ll always prefer to stay behind your pony and hide a bit; it’s just how I feel most comfortable..  ྀིᥩ
   </tr>
 </table>
 
 
 <table width="100%">
   <tr>
-    <td valign="right" width="55%">
-       𓈒૮꒰ྀི ᴗ͈ . ᴗ͈ ∩꒱აྀི ⸝⸝◟ ͜ My personality can be quite varied; at times, I might act rather impulsively—or even quite childishly—and then suddenly go silent and stop talking. I’m not angry with you, though! So, if that bothers you, just let me know so I can become aware of it.◟𓈒ֺּׅ །ྀི
+    <td valign="right" width="64%">
+       𓈒૮꒰ྀི ᴗ͈ . ᴗ͈ ∩꒱აྀི ⸝⸝◟ ͜I tend to be quite calm and quiet for the most part, though at times I can act in an immature way. I also tend to grow fond of people very quickly, and I become quite attached to them.◟𓈒ֺּׅ །ྀི
                   
       
    ꒰۪۪꒰۪۪ ᩧ❤۫ 𓈒ֺּI’m a fictionlink of all the Pure Vanilla variants—especially Pure Vanilla Kitsune—so you might see me in PT wearing his skin, or the Seraphim PV skin!𓈒໒ 𓏼ཾ›̥̥̥𓈒ཫ
@@ -41,6 +41,9 @@ Any pony can do C+H unless a DNI-DNIUF is specified.໒꒱𓈒ׅৎ
 
 
 <img width="1280" height="86" alt="image" src="https://github.com/user-attachments/assets/bd65167b-9043-4701-be96-eabaced07d7b" />
+
+
+
 
 
 
