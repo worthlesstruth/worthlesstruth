@@ -27,7 +27,7 @@ Any pony can do C+H unless a DNI-DNIUF is specified.໒꒱𓈒ׅৎ
 <table width="100%">
   <tr>
     <td valign="right" width="64%">
-       𓈒૮꒰ྀི ᴗ͈ . ᴗ͈ ∩꒱აྀི ⸝⸝◟ ͜I tend to be quite calm and quiet for the most part, though at times I can act in an immature way. I also tend to grow fond of people very quickly, and I become quite attached to them.◟𓈒ֺּׅ །ྀི
+       𓈒૮꒰ྀི ᴗ͈ . ᴗ͈ ∩꒱აྀི ⸝⸝◟ ͜I tend to be quite calm and quiet for the most part, though at times I can act in an immature way. I also tend to grow fond of people very quickly, and I become quite attached to them. And because of that, I tend to feel lonely very easily, and I can suddenly withdraw.◟𓈒ֺּׅ །ྀི
                   
       
    ꒰۪۪꒰۪۪ ᩧ❤۫ 𓈒ֺּI’m a fictionlink of all the Pure Vanilla variants—especially Pure Vanilla Kitsune—so you might see me in PT wearing his skin, or the Seraphim PV skin!𓈒໒ 𓏼ཾ›̥̥̥𓈒ཫ
